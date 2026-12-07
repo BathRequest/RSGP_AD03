@@ -1,0 +1,26 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.rsgp.fp.dam.ad.ejercicio03'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+
+dependencies {
+    // CockroachDB usa el protocolo de PostgreSQL: se conecta con el driver JDBC de PostgreSQL
+    implementation 'org.postgresql:postgresql:42.7.4'
+}
+
+application {
+    mainClass = 'com.rsgp.fp.dam.ad.ejercicio03.Main'
+}
